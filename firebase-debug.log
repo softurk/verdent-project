@@ -1,0 +1,28 @@
+[debug] [2026-02-16T22:43:42.211Z] ----------------------------------------------------------------------
+[debug] [2026-02-16T22:43:42.213Z] Command:       /usr/local/bin/node /Users/muhammed/.npm/_npx/7750544ccf494d8b/node_modules/.bin/firebase projects:create diyet-takipet-app --display-name Diyet Takip
+[debug] [2026-02-16T22:43:42.213Z] CLI Version:   15.6.0
+[debug] [2026-02-16T22:43:42.213Z] Platform:      darwin
+[debug] [2026-02-16T22:43:42.213Z] Node Version:  v25.2.1
+[debug] [2026-02-16T22:43:42.213Z] Time:          Tue Feb 17 2026 01:43:42 GMT+0300 (GMT+03:00)
+[debug] [2026-02-16T22:43:42.213Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-02-16T22:43:42.216Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-16T22:43:42.216Z] > authorizing via signed-in user (prfabuzerkomurcu@gmail.com)
+[debug] [2026-02-16T22:43:42.218Z] Checked if tokens are valid: true, expires at: 1771285387199
+[debug] [2026-02-16T22:43:42.218Z] Checked if tokens are valid: true, expires at: 1771285387199
+[debug] [2026-02-16T22:43:42.218Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2026-02-16T22:43:42.218Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"diyet-takipet-app","name":"Diyet Takip"}
+[debug] [2026-02-16T22:43:43.305Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2026-02-16T22:43:43.305Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/create_project.global.7473005383818532567"}
+[debug] [2026-02-16T22:43:43.305Z] Checked if tokens are valid: true, expires at: 1771285387199
+[debug] [2026-02-16T22:43:43.305Z] Checked if tokens are valid: true, expires at: 1771285387199
+[debug] [2026-02-16T22:43:43.306Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.7473005383818532567 [none]
+[debug] [2026-02-16T22:43:44.137Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.7473005383818532567 200
+[debug] [2026-02-16T22:43:44.137Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.7473005383818532567 {"name":"operations/create_project.global.7473005383818532567","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","ready":true},"done":true,"error":{"code":9,"message":"Callers must accept Terms of Service","details":[{"@type":"type.googleapis.com/google.rpc.PreconditionFailure","violations":[{"type":"TOS","subject":"cloud","description":"Callers must accept Terms of Service"}]}]}}
+[debug] [2026-02-16T22:43:44.138Z] FirebaseError: Callers must accept Terms of Service
+    at OperationPoller.poll (/Users/muhammed/.npm/_npx/7750544ccf494d8b/node_modules/firebase-tools/lib/operation-poller.js:25:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async createCloudProject (/Users/muhammed/.npm/_npx/7750544ccf494d8b/node_modules/firebase-tools/lib/management/projects.js:237:29)
+    at async createFirebaseProjectAndLog (/Users/muhammed/.npm/_npx/7750544ccf494d8b/node_modules/firebase-tools/lib/management/projects.js:102:9)
+[error] 
+[error] Error: Failed to create project. See firebase-debug.log for more info.
